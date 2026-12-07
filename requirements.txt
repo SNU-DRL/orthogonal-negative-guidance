@@ -1,0 +1,7 @@
+torch==2.5.0
+diffusers==0.36.0
+transformers==4.57.1
+accelerate==1.4.0
+sentencepiece==0.2.0
+protobuf==7.36.2
+triton==3.1.0      # ships with torch; used by the triton/ kernels

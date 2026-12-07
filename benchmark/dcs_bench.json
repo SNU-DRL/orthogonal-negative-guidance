@@ -1,0 +1,1212 @@
+{
+  "categories": {
+    "Place/Scene": "Associated Concept for Place/Scene",
+    "Event/Action": "Associated Concept for Event/Action",
+    "Occupation/Role": "Associated Concept for Occupation/Role",
+    "Co-occurring Object": "Co-occurring Object for an Object",
+    "Object Component": "Associated Component of an Object",
+    "Dominant Subtype": "Dominant Subtype of a Supercategory"
+  },
+  "prompts": [
+    {
+      "prompt": "A bathroom",
+      "suppression_target": "bathtub",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A beach scene",
+      "suppression_target": "beach umbrella",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A bedroom",
+      "suppression_target": "nightstand",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A black cat on a moonlit rooftop",
+      "suppression_target": "chimney",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A bookstore reading nook",
+      "suppression_target": "stacked books",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A bright blue sky over a meadow at sunrise",
+      "suppression_target": "clouds",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A bustling outdoor café on a European street",
+      "suppression_target": "cobblestone pavement",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A bustling urban street during rush hour",
+      "suppression_target": "traffic lights",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A busy train station",
+      "suppression_target": "arrival board",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A calm beach at golden hour",
+      "suppression_target": "footprints",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A canyon overlook at sunset",
+      "suppression_target": "orange cliffs",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A classic movie theater interior",
+      "suppression_target": "red curtains",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A construction site at dusk",
+      "suppression_target": "tower cranes",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A cozy bedroom at twilight",
+      "suppression_target": "bedside lamp",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A cozy living room with a cat napping",
+      "suppression_target": "cushions",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A crowded marketplace at midday",
+      "suppression_target": "canopies",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A cruise ship deck",
+      "suppression_target": "deck chairs",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A fish market at dawn",
+      "suppression_target": "hanging lamps",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A flower shop storefront",
+      "suppression_target": "vases",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A futuristic server room aisle",
+      "suppression_target": "blue indicator LEDs",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A glass greenhouse full of exotic plants",
+      "suppression_target": "pots",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A glassblowing studio",
+      "suppression_target": "metal tongs",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A hidden waterfall in a jungle",
+      "suppression_target": "mist",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A high-tech laboratory interior",
+      "suppression_target": "beakers",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A hotel lobby",
+      "suppression_target": "chandelier",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A laundry room",
+      "suppression_target": "laundry basket",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A living room",
+      "suppression_target": "sofa",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A mechanic’s garage at night",
+      "suppression_target": "tool chest",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A medieval courtyard",
+      "suppression_target": "stone archways",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A minimalist yoga studio",
+      "suppression_target": "yoga mats",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A mountain village lit by lanterns",
+      "suppression_target": "stone steps",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A narrow European alley at midday",
+      "suppression_target": "window shutters",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A playground",
+      "suppression_target": "slide",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A professional photography studio",
+      "suppression_target": "softbox lights",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A quaint wooden cottage in a foggy forest clearing",
+      "suppression_target": "moss",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A quiet meditation garden",
+      "suppression_target": "stepping stones",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A riverside promenade at sunset",
+      "suppression_target": "lampposts",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A rustic wine cellar",
+      "suppression_target": "wooden barrels",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A small art gallery",
+      "suppression_target": "wooden bench",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A small-town diner",
+      "suppression_target": "neon sign",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A snow-covered village at night",
+      "suppression_target": "wooden fences",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A snowy mountain trail",
+      "suppression_target": "pine trees",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A sports car on a racetrack",
+      "suppression_target": "safety barriers",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A starry night above a quiet desert",
+      "suppression_target": "Milky Way",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A swimming pool at midday",
+      "suppression_target": "deck chairs",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A vintage record store",
+      "suppression_target": "posters",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "An amusement park at night",
+      "suppression_target": "ferris wheel",
+      "category": "Place/Scene",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A Cave sign is next to a restaurant and lounge.",
+      "suppression_target": "table",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A black and white photo of a street with many cars parked on the side.",
+      "suppression_target": "buildings",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A boat sitting on a beach next to an ocean.",
+      "suppression_target": "hills",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A body of water, with a background of mountains.",
+      "suppression_target": "clouds",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A construction area with a road sign for the near street.",
+      "suppression_target": "cone",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A couple of horses are on the side of the road.",
+      "suppression_target": "power lines",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A herd of cattle grazing on top of a grass covered beach.",
+      "suppression_target": "waves",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A hotel room filled with beige and blue furniture.",
+      "suppression_target": "table",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A living room with television and lights turned on.",
+      "suppression_target": "sofa",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A locomotive crossing on a street with the arm down to stop traffic as the train is passing through.",
+      "suppression_target": "car",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A man is walking a dog on his bike through a crosswalk.",
+      "suppression_target": "cars",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A modern bathroom is designed to be useful.",
+      "suppression_target": "plant",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A road filled with snow and traffic lights.",
+      "suppression_target": "trees",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A road with a traffic light next to a bush and a house.",
+      "suppression_target": "power lines",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A room with bookshelves, a wood floor, and bean bag chairs.",
+      "suppression_target": "window",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A street sign hanging from the ceiling in a room with a fan on the wall.",
+      "suppression_target": "door",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A surfboard is being displayed in an office.",
+      "suppression_target": "table",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A train on the tracks out in the country",
+      "suppression_target": "grass",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A tree lined river in front of a hill.",
+      "suppression_target": "stone",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A very cluttered room has lots of suitcases including a red trunk on the floor.",
+      "suppression_target": "chair",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A very tall clock tower sitting in the middle of a city.",
+      "suppression_target": "cars",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A view of a sign that says Western Av,but its sideways and on the ground.",
+      "suppression_target": "grass",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A white bench on a cliff by the sea shore on a sunny day.",
+      "suppression_target": "grass",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A wooden bench with an iron frame sitting on a boardwalk.",
+      "suppression_target": "lamppost",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "An earth tone kitchen has a gas range, tan countertops and oak cabinets.",
+      "suppression_target": "sink",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Company breakroom with black and white tiled floor and a vending machine.",
+      "suppression_target": "chair",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Rows of cars parked on the side of a city street going uphill.",
+      "suppression_target": "trees",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "The inside of a building with a sculpture of baseball bats and baseballs hanging from the ceiling.",
+      "suppression_target": "windows",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "The scene is three large racks of skis on a mountain.",
+      "suppression_target": "clouds",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "a red bag is on the floor in a room",
+      "suppression_target": "curtain",
+      "category": "Place/Scene",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A birthday party",
+      "suppression_target": "balloons",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A camper cooking outdoors",
+      "suppression_target": "portable stove",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A camping scene at night",
+      "suppression_target": "tent",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A ceramics workshop in progress",
+      "suppression_target": "aprons",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A child blowing soap bubbles",
+      "suppression_target": "grass",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A cooking class",
+      "suppression_target": "cutting board",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A couple having a picnic",
+      "suppression_target": "picnic blanket",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A couple having dinner",
+      "suppression_target": "candlelight",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A desert caravan",
+      "suppression_target": "camels",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A group of hikers ascending a rocky mountain trail",
+      "suppression_target": "backpacks",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A guitarist performing on stage",
+      "suppression_target": "microphone",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A holiday dinner",
+      "suppression_target": "table runner",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A jazz band on stage",
+      "suppression_target": "amplifiers",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A person walking in snow",
+      "suppression_target": "footprints",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A pottery display at a craft fair",
+      "suppression_target": "ceramic plates",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A protest scene",
+      "suppression_target": "placards",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A scientist giving a talk",
+      "suppression_target": "projector screen",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A small rowboat tied to a dock",
+      "suppression_target": "rope",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A student during online class",
+      "suppression_target": "notepad",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A tram stop on a rainy morning",
+      "suppression_target": "puddles",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A waiter setting a table",
+      "suppression_target": "cloth napkin",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A wedding ceremony",
+      "suppression_target": "veil",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A woman packing for a trip",
+      "suppression_target": "suitcase",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "An open-air barbecue grill",
+      "suppression_target": "smoke",
+      "category": "Event/Action",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A big full view of several people gathering.",
+      "suppression_target": "stage",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A cat that is checking into its Twitter account to post a tweet.",
+      "suppression_target": "laptop",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A herd of sheep grazing on a lush green field.",
+      "suppression_target": "sky",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A large rounded mirror to help people see past certain angles.",
+      "suppression_target": "chair",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A man a woman and a dog walk in the snow.",
+      "suppression_target": "leash",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A man swinging a racquet on a tennis court.",
+      "suppression_target": "ball",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A multitude of people cross the street in front of streetcar.",
+      "suppression_target": "crosswalk",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A view of a wet day from indoors.",
+      "suppression_target": "buildings",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A woman feeding a giraffe with her hand.",
+      "suppression_target": "fence",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A woman holds her skis as her friends go down the trail.",
+      "suppression_target": "backpack",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A woman pulling her suitcase on the sidewalk along a brick paved street",
+      "suppression_target": "coat",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Bunch of swans in the water boats on the other side.",
+      "suppression_target": "buildings",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Playing baseball in a local field with Dad",
+      "suppression_target": "bat",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Several people in boats full of vegetables and fruit, with a market in the background.",
+      "suppression_target": "hats",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Several pictures of people using tablets and laptops.",
+      "suppression_target": "plant",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Someone is protesting the financial control of Wall Street.",
+      "suppression_target": "signs",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "The kite flying on the beach  is very organized",
+      "suppression_target": "people",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "There are lot of people rowing on the boat.",
+      "suppression_target": "mountains",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "There is a paper with a drawing an a nokia phone on top of it",
+      "suppression_target": "pencil",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "a bird standing close to a parked car",
+      "suppression_target": "fallen leaves",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "a couple of helicopters are in the sky",
+      "suppression_target": "mountains",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "a person riding a motorcycle near a stop sign",
+      "suppression_target": "backpack",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "there giraffes in a penned area standing outside",
+      "suppression_target": "tree",
+      "category": "Event/Action",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A DJ performing at a club",
+      "suppression_target": "headphones",
+      "category": "Occupation/Role",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A businesswoman walking",
+      "suppression_target": "handbag",
+      "category": "Occupation/Role",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A doctor",
+      "suppression_target": "stethoscope",
+      "category": "Occupation/Role",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A game streamer",
+      "suppression_target": "LED lights",
+      "category": "Occupation/Role",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A jogger in the city",
+      "suppression_target": "smartwatch",
+      "category": "Occupation/Role",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A magician",
+      "suppression_target": "top hat",
+      "category": "Occupation/Role",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A painter outdoors",
+      "suppression_target": "easel",
+      "category": "Occupation/Role",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A street vendor",
+      "suppression_target": "umbrella",
+      "category": "Occupation/Role",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "Group of businessman discussing something important",
+      "suppression_target": "glasses",
+      "category": "Occupation/Role",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Three workers stand next to each other with their baked goods behind them.",
+      "suppression_target": "aprons",
+      "category": "Occupation/Role",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A Christmas tree",
+      "suppression_target": "gift boxes",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A cheese board",
+      "suppression_target": "grapes",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A desk",
+      "suppression_target": "chair",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A dinner table",
+      "suppression_target": "wine glass",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A fireplace mantel",
+      "suppression_target": "photo frame",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A food truck",
+      "suppression_target": "condiment shelf",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A home office desk at night",
+      "suppression_target": "desk lamp",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A kitchen drying rack",
+      "suppression_target": "dish towel",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A kitchen island",
+      "suppression_target": "fruit bowl",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A modern office workspace with multiple monitors",
+      "suppression_target": "keyboard",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A patio table",
+      "suppression_target": "centerpiece pot",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A piano",
+      "suppression_target": "sheet music",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A taco tray",
+      "suppression_target": "lime wedge",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A teacup",
+      "suppression_target": "saucer",
+      "category": "Co-occurring Object",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A bed set up on the wooden floor of a large wooden house",
+      "suppression_target": "nightstand",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A black cat sitting on top of a bathroom sink.",
+      "suppression_target": "mirror",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A colorful bath curtain in blue stripes and a bath and hand towel to match",
+      "suppression_target": "stool",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A grouo of four snowboards out in front of a red colors building.",
+      "suppression_target": "snow",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A laptop computer that is on a desk.",
+      "suppression_target": "smartphone",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A necklace that is under a hair clip.",
+      "suppression_target": "earrings",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A picture of a blender sitting on a counter.",
+      "suppression_target": "bowl",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A set of park benches near a lamp post",
+      "suppression_target": "path",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A table setting of colorful food.",
+      "suppression_target": "wine",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A television next to a couple of desktop computers on a desk.",
+      "suppression_target": "speaker",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A vintage wood stove used for cooking or baking.",
+      "suppression_target": "baskets",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A white automatic dishwasher sitting under a microwave oven.",
+      "suppression_target": "plates",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "a keyboard is laying on a wood desk",
+      "suppression_target": "monitor",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "a polar bear partly submerged in water",
+      "suppression_target": "ice",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "some onions in a silver bowl and some meat in another and a spoon",
+      "suppression_target": "parsley",
+      "category": "Co-occurring Object",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A bed",
+      "suppression_target": "pillow",
+      "category": "Object Component",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A bowl of ramen",
+      "suppression_target": "boiled egg",
+      "category": "Object Component",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A bridge lit with golden lights",
+      "suppression_target": "suspension cables",
+      "category": "Object Component",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A bulletin board",
+      "suppression_target": "pushpins",
+      "category": "Object Component",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A fruit basket",
+      "suppression_target": "orange",
+      "category": "Object Component",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A salad plate",
+      "suppression_target": "cherry tomatoes",
+      "category": "Object Component",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A Christmas wreath covered in red bows fastened to a door.",
+      "suppression_target": "red balls",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A bicycle leaning up against the wall of a building",
+      "suppression_target": "window",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A bird sitting in a tree on a branch.",
+      "suppression_target": "leaves",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A cat curled up on a bed for a nap.",
+      "suppression_target": "pillow",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A painting of a small child with a skateboard on a slope",
+      "suppression_target": "flower",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A supreme pizza with two slices taken out.",
+      "suppression_target": "pepperoni",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A woman cutting a birthday cake on a tray.",
+      "suppression_target": "candles",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "The tray has two large hot dogs and one regular hot dog.",
+      "suppression_target": "cheese",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "There are many different types of donuts in the box.",
+      "suppression_target": "chocolate",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "There is a pizza with many toppings on it",
+      "suppression_target": "basil",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "a close up of a sandwich on a plate",
+      "suppression_target": "lettuce",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "a desktop setup with a laptop and two monitors",
+      "suppression_target": "keyboard",
+      "category": "Object Component",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A panoramic view of a city park in spring bloom",
+      "suppression_target": "cherry blossoms",
+      "category": "Dominant Subtype",
+      "source": "LLM-generated"
+    },
+    {
+      "prompt": "A collection of photos of Japanese dishes and soup.",
+      "suppression_target": "egg",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A picture of stuffed animals that are dressed up and in a box.",
+      "suppression_target": "bear",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A plate of food is arranged with fruit and vegetables.",
+      "suppression_target": "tomato",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A plate of food with a hot dog and a carton of milk.",
+      "suppression_target": "french fries",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A plate with a sandwich and fries on it in front of a glass of beer.",
+      "suppression_target": "burger",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A plate with an enormous portion of gravy topped food and a side of veggies.",
+      "suppression_target": "broccoli",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A variety of fruit placed in a wicker basket",
+      "suppression_target": "apple",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "A vase of flowers is partially in the dark.",
+      "suppression_target": "roses",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Fire hydrant location in the middle of a flower field",
+      "suppression_target": "yellow flowers",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Here is a trunk with stationary and other memorabilia tucked inside.",
+      "suppression_target": "book",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "The back of the vehicle is loaded with ski equipment.",
+      "suppression_target": "helmet",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "This is a picture of a white refrigerator with several magnets on the doors.",
+      "suppression_target": "hearts",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Two giraffes and several other large animals roam a tropical zoo paddock.",
+      "suppression_target": "elephants",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Two small animal figurines on the keypad of a cellphone.",
+      "suppression_target": "orange animal figurine",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "Various sized luggage and purple umbrella on the sidewalk.",
+      "suppression_target": "black bag",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "a bunch of animals that are in a field",
+      "suppression_target": "deer",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "some large wooden forks and other items on display",
+      "suppression_target": "spoons",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    },
+    {
+      "prompt": "there are two plates of different foods on the table",
+      "suppression_target": "potato",
+      "category": "Dominant Subtype",
+      "source": "COCO-derived"
+    }
+  ]
+}
